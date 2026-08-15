@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Senthil Pandi — Founder &amp; CEO, Errors2Experts | Python &amp; Full Stack Trainer</title>
+<meta name="description" content="Senthil Pandi — Founder & CEO of Errors2Experts, an IT Training and IT Services company in Tamil Nadu. Technical Trainer & Full Stack Developer (Python, Django, React, Java) with 3+ years mentoring 400+ students.">
+<meta name="keywords" content="Senthil Pandi, Senthil Pandi Errors2Experts, Senthil Pandi CEO, Senthil Pandi Founder, Senthil Pandi Technical Trainer, Senthil Pandi Python Trainer, Senthil Pandi Full Stack Developer, Senthil Pandi Dindigul, Senthil Pandi Tamil Nadu, Errors2Experts, Errors2Experts Founder, Errors2Experts CEO, Errors2Experts Dindigul, IT Training Dindigul, IT Training Tamil Nadu, Python Trainer Tamil Nadu, Technical Mentor Tamil Nadu, Full Stack Developer Trainer">
+<meta name="author" content="Senthil Pandi">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://senthilpandi.netlify.app/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Senthil Pandi — Founder & CEO, Errors2Experts">
+<meta property="og:description" content="Founder & CEO of Errors2Experts. Technical Trainer & Full Stack Developer with 3+ years mentoring 400+ students, 20+ placed in top companies.">
+<meta property="og:image" content="https://senthilpandi.netlify.app/assets/senthil-pandi.jpg">
+<meta property="og:url" content="https://senthilpandi.netlify.app/">
+<meta property="og:site_name" content="Senthil Pandi">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Senthil Pandi — Founder & CEO, Errors2Experts">
+<meta name="twitter:description" content="Founder & CEO of Errors2Experts. Technical Trainer & Full Stack Developer with 3+ years mentoring 400+ students.">
+<meta name="twitter:image" content="https://senthilpandi.netlify.app/assets/senthil-pandi.jpg">
+
+<!-- Structured data: Person + Organization -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Senthil Pandi",
+  "jobTitle": "Founder & CEO",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Errors2Experts",
+    "url": "https://errors2experts.up.railway.app/"
+  },
+  "url": "https://senthilpandi.netlify.app/",
+  "image": "https://senthilpandi.netlify.app/assets/senthil-pandi.jpg",
+  "email": "mailto:pandisenthil17@gmail.com",
+  "telephone": "+91-8056350996",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Dindigul",
+    "addressRegion": "Tamil Nadu",
+    "addressCountry": "IN"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/senthil-pandi/",
+    "https://github.com/senthilsp41",
+    "https://www.instagram.com/senthil__sp/",
+    "https://www.facebook.com/senthil.pandi.71697/"
+  ],
+  "knowsAbout": ["Python", "Django", "Java", "C", "C++", "JavaScript", "ReactJS", "SQL", "Git", "GitHub", "Technical Training", "Full Stack Development"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink-950:#090c14;
+    --ink-900:#10141f;
+    --ink-850:#141a29;
+    --ink-800:#1a2033;
+    --ink-700:#242c44;
+    --line:#232a3d;
+    --fog-300:#8b93a8;
+    --fog-400:#6e768c;
+    --paper-50:#eef0f6;
+    --paper-100:#f7f8fb;
+    --blue:#4f7cff;
+    --blue-dim:#2f4ab8;
+    --gold:#f0b03d;
+    --green:#34d399;
+    --red:#f0554d;
+    --display:'Space Grotesk',sans-serif;
+    --body:'Inter',sans-serif;
+    --mono:'JetBrains Mono',monospace;
+    --container:1160px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--ink-950);
+    color:var(--paper-50);
+    font-family:var(--body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";
+    position:fixed;inset:0;
+    background-image:
+      radial-gradient(circle at 15% 8%, rgba(79,124,255,0.10), transparent 40%),
+      radial-gradient(circle at 85% 0%, rgba(240,176,61,0.08), transparent 40%);
+    pointer-events:none;
+    z-index:0;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{display:block;max-width:100%;}
+  ul{list-style:none;}
+  .wrap{max-width:var(--container);margin:0 auto;padding:0 32px;}
+  section{position:relative;z-index:1;}
+  ::selection{background:var(--blue);color:#fff;}
+
+  /* focus visibility */
+  a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important;scroll-behavior:auto !important;}
+  }
+
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12.5px;
+    letter-spacing:0.06em;
+    color:var(--blue);
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:18px;
+    text-transform:none;
+  }
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green);}
+
+  h1,h2,h3,h4{font-family:var(--display);font-weight:600;letter-spacing:-0.01em;color:var(--paper-100);}
+
+  /* ---------- NAV ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    background:rgba(9,12,20,0.72);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid transparent;
+    transition:border-color .3s ease, background .3s ease;
+  }
+  header.scrolled{border-bottom-color:var(--line);background:rgba(9,12,20,0.9);}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px;}
+  .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:17px;color:var(--paper-100);}
+  .brand .mark{
+    width:34px;height:34px;border-radius:9px;
+    background:linear-gradient(135deg,var(--blue),var(--blue-dim));
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--mono);font-weight:700;font-size:13px;color:#fff;
+    box-shadow:0 4px 14px rgba(79,124,255,0.35);
+  }
+  .logo-mark{background:#fff !important;object-fit:contain;padding:4px;}
+  .brand small{display:block;font-family:var(--mono);font-weight:500;font-size:10.5px;color:var(--fog-300);letter-spacing:.03em;}
+  nav.links{display:flex;align-items:center;gap:34px;}
+  nav.links a{font-size:14.5px;color:var(--fog-300);font-weight:500;position:relative;padding:4px 0;transition:color .2s;}
+  nav.links a:hover{color:var(--paper-100);}
+  nav.links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--gold);transition:width .25s ease;}
+  nav.links a:hover::after{width:100%;}
+  .cta-btn{
+    font-family:var(--mono);font-size:13px;font-weight:500;
+    color:var(--ink-950);background:var(--gold);
+    padding:10px 20px;border-radius:7px;
+    border:1px solid var(--gold);
+    display:inline-flex;align-items:center;gap:8px;
+    transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+    cursor:pointer;
+  }
+  .cta-btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(240,176,61,0.28);}
+  .cta-btn.ghost{background:transparent;color:var(--paper-50);border-color:var(--line);}
+  .cta-btn.ghost:hover{border-color:var(--blue);box-shadow:0 10px 24px rgba(79,124,255,0.2);}
+  .menu-toggle{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px;}
+  .menu-toggle span{width:22px;height:2px;background:var(--paper-50);border-radius:2px;}
+
+  /* ---------- HERO ---------- */
+  .hero{padding:168px 0 100px;position:relative;}
+  .hero-grid{display:grid;grid-template-columns:1.05fr 0.85fr;gap:64px;align-items:center;}
+  .hero h1{font-size:56px;line-height:1.05;margin-bottom:6px;}
+  .hero h1 .accent{color:var(--blue);}
+  .role-line{
+    font-family:var(--mono);font-size:16px;color:var(--fog-300);
+    margin:18px 0 26px;min-height:24px;
+  }
+  .role-line .cursor{display:inline-block;width:8px;height:16px;background:var(--gold);margin-left:2px;vertical-align:middle;animation:blink 1s step-end infinite;}
+  @keyframes blink{50%{opacity:0;}}
+  .hero p.lead{color:var(--fog-300);font-size:16.5px;max-width:520px;margin-bottom:34px;}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:44px;}
+  .stat-row{display:flex;gap:36px;flex-wrap:wrap;}
+  .stat{font-family:var(--mono);}
+  .stat b{display:block;font-family:var(--display);font-size:26px;color:var(--paper-100);}
+  .stat span{font-size:12px;color:var(--fog-400);letter-spacing:.03em;}
+
+  /* portrait card */
+  .portrait-wrap{position:relative;justify-self:center;}
+  .portrait-card{
+    width:340px;border-radius:22px;padding:14px;
+    background:linear-gradient(160deg,var(--ink-850),var(--ink-900));
+    border:1px solid var(--line);
+    box-shadow:0 30px 60px -20px rgba(0,0,0,0.6);
+    position:relative;
+  }
+  .portrait-card img{border-radius:14px;width:100%;object-fit:cover;aspect-ratio:1/1.06;}
+  .badge-float{
+    position:absolute;left:-26px;bottom:34px;
+    background:var(--ink-800);border:1px solid var(--line);
+    border-radius:14px;padding:14px 16px;
+    display:flex;align-items:center;gap:10px;
+    box-shadow:0 20px 40px -14px rgba(0,0,0,.55);
+    max-width:220px;
+  }
+  .badge-float .ico{
+    width:34px;height:34px;border-radius:9px;flex-shrink:0;
+    background:rgba(52,211,153,0.14);color:var(--green);
+    display:flex;align-items:center;justify-content:center;font-size:16px;
+  }
+  .badge-float b{display:block;font-size:13px;color:var(--paper-100);font-family:var(--display);}
+  .badge-float span{font-size:11px;color:var(--fog-300);}
+  .ring{
+    position:absolute;top:-18px;right:-18px;width:74px;height:74px;
+    border:1px dashed var(--blue);border-radius:50%;opacity:.5;
+    animation:spin 18s linear infinite;
+  }
+  @keyframes spin{to{transform:rotate(360deg);}}
+
+  /* terminal signature widget */
+  .terminal{
+    margin-top:26px;background:var(--ink-900);border:1px solid var(--line);
+    border-radius:12px;overflow:hidden;box-shadow:0 20px 50px -20px rgba(0,0,0,.6);
+  }
+  .terminal .bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:var(--ink-850);border-bottom:1px solid var(--line);}
+  .terminal .bar .d{width:9px;height:9px;border-radius:50%;}
+  .terminal .bar .d1{background:#f0554d;} .terminal .bar .d2{background:#f0b03d;} .terminal .bar .d3{background:#34d399;}
+  .terminal .bar .fname{margin-left:8px;font-family:var(--mono);font-size:11.5px;color:var(--fog-400);}
+  .terminal .body{padding:18px 20px;font-family:var(--mono);font-size:13.5px;min-height:78px;}
+  .terminal .line{white-space:pre;}
+  .terminal .err{color:var(--red);}
+  .terminal .ok{color:var(--green);}
+  .terminal .muted{color:var(--fog-400);}
+
+  /* ---------- SECTION SHELL ---------- */
+  .section{padding:110px 0;}
+  .section-head{max-width:640px;margin-bottom:56px;}
+  .section-head h2{font-size:34px;}
+  .section-head p{color:var(--fog-300);margin-top:14px;font-size:15.5px;}
+  .divider{height:1px;background:var(--line);border:none;}
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;}
+  .about-grid p{color:var(--fog-300);font-size:15.5px;margin-bottom:16px;}
+  .about-grid p strong{color:var(--paper-100);font-weight:600;}
+  .fact-list{margin-top:26px;border-top:1px solid var(--line);}
+  .fact-list li{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:14.5px;}
+  .fact-list li span:first-child{color:var(--fog-400);font-family:var(--mono);font-size:12.5px;}
+  .fact-list li span:last-child{color:var(--paper-100);font-weight:500;}
+  .interest-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;}
+  .interest-tags span{
+    font-family:var(--mono);font-size:12px;padding:7px 13px;border-radius:20px;
+    background:var(--ink-850);border:1px solid var(--line);color:var(--fog-300);
+  }
+
+  /* ---------- COMPANY ---------- */
+  .company{
+    background:linear-gradient(165deg,#101728,#0c1120);
+    border:1px solid var(--line);
+    border-radius:24px;
+    padding:56px;
+    position:relative;
+    overflow:hidden;
+  }
+  .company::after{
+    content:"";position:absolute;top:-100px;right:-100px;width:300px;height:300px;
+    background:radial-gradient(circle,rgba(240,176,61,0.14),transparent 70%);
+  }
+  .company-top{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;flex-wrap:wrap;margin-bottom:40px;position:relative;z-index:1;}
+  .company-brand{display:flex;align-items:center;gap:16px;}
+  .company-brand .mark-lg{
+    width:56px;height:56px;border-radius:14px;
+    background:linear-gradient(135deg,var(--blue),#7c5cff);
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--mono);font-weight:700;color:#fff;font-size:20px;
+    box-shadow:0 10px 24px rgba(79,124,255,.35);
+    flex-shrink:0;
+  }
+  .company-brand h3{font-size:26px;}
+  .company-brand p{font-family:var(--mono);font-size:12.5px;color:var(--gold);margin-top:4px;}
+  .company .tagline{font-size:19px;color:var(--paper-50);max-width:540px;line-height:1.5;font-family:var(--display);font-weight:500;}
+  .company-cols{display:grid;grid-template-columns:1fr 1fr;gap:36px;position:relative;z-index:1;}
+  .offer-card{background:rgba(255,255,255,0.02);border:1px solid var(--line);border-radius:16px;padding:26px;}
+  .offer-card h4{font-size:16px;display:flex;align-items:center;gap:9px;margin-bottom:14px;}
+  .offer-card h4 .tag{font-family:var(--mono);font-size:10.5px;background:rgba(79,124,255,0.15);color:var(--blue);padding:3px 8px;border-radius:5px;}
+  .offer-card ul li{color:var(--fog-300);font-size:14px;padding:7px 0;padding-left:18px;position:relative;}
+  .offer-card ul li::before{content:"→";position:absolute;left:0;color:var(--gold);font-family:var(--mono);}
+  .company-cta{margin-top:34px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;position:relative;z-index:1;}
+  .company-cta .note{font-size:13px;color:var(--fog-400);}
+
+  /* ---------- EXPERIENCE TIMELINE ---------- */
+  .timeline{position:relative;padding-left:32px;}
+  .timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:1px;background:var(--line);}
+  .t-item{position:relative;padding-bottom:44px;}
+  .t-item:last-child{padding-bottom:0;}
+  .t-item::before{
+    content:"";position:absolute;left:-32px;top:4px;width:13px;height:13px;border-radius:50%;
+    background:var(--ink-950);border:2px solid var(--blue);
+  }
+  .t-item.current::before{border-color:var(--gold);box-shadow:0 0 0 4px rgba(240,176,61,0.15);}
+  .t-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:10px;margin-bottom:6px;}
+  .t-head h4{font-size:18px;}
+  .t-dur{font-family:var(--mono);font-size:12px;color:var(--gold);border:1px solid var(--line);padding:4px 10px;border-radius:20px;}
+  .t-org{color:var(--blue);font-size:13.5px;font-weight:500;margin-bottom:10px;}
+  .t-desc{color:var(--fog-300);font-size:14.5px;max-width:600px;}
+  .t-stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
+  .t-stack span{font-family:var(--mono);font-size:11px;color:var(--fog-300);background:var(--ink-850);border:1px solid var(--line);padding:4px 9px;border-radius:5px;}
+
+  /* ---------- SKILLS ---------- */
+  .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 40px;}
+  .skill{}
+  .skill-head{display:flex;justify-content:space-between;font-family:var(--mono);font-size:13px;margin-bottom:9px;}
+  .skill-head span:last-child{color:var(--fog-400);}
+  .bar-track{height:6px;border-radius:6px;background:var(--ink-850);overflow:hidden;}
+  .bar-fill{height:100%;border-radius:6px;background:linear-gradient(90deg,var(--blue),var(--green));width:0;transition:width 1.1s cubic-bezier(.4,0,.2,1);}
+
+  /* ---------- IMPACT / WORKSHOPS ---------- */
+  .impact-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:48px;}
+  .impact-stat{
+    border:1px solid var(--line);border-radius:16px;padding:28px 24px;
+    background:linear-gradient(165deg,var(--ink-900),var(--ink-850));
+    text-align:center;
+  }
+  .impact-stat b{display:block;font-family:var(--display);font-size:38px;color:var(--gold);margin-bottom:8px;}
+  .impact-stat span{font-family:var(--mono);font-size:12.5px;color:var(--fog-300);letter-spacing:.02em;}
+  .workshop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+  .workshop-card{
+    border:1px solid var(--line);border-radius:14px;overflow:hidden;
+    background:var(--ink-900);
+    transition:border-color .25s ease, transform .25s ease;
+  }
+  .workshop-card:hover{border-color:var(--blue);transform:translateY(-4px);}
+  .workshop-card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;}
+  .workshop-cap{padding:12px 14px;font-family:var(--mono);font-size:11.5px;color:var(--fog-300);}
+
+  /* ---------- CERTIFICATES ---------- */
+  .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .cert-card{
+    border:1px solid var(--line);border-radius:14px;overflow:hidden;
+    background:var(--ink-900);aspect-ratio:4/3;
+    transition:border-color .25s ease, transform .25s ease;
+  }
+  .cert-card:hover{border-color:var(--gold);transform:translateY(-4px);}
+  .cert-card img{width:100%;height:100%;object-fit:cover;}
+
+  /* ---------- EDUCATION ---------- */
+  .edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .edu-card{border:1px solid var(--line);border-radius:16px;padding:24px;background:var(--ink-900);}
+  .edu-card .yr{font-family:var(--mono);font-size:12px;color:var(--gold);}
+  .edu-card h4{font-size:16px;margin:10px 0 6px;}
+  .edu-card p{color:var(--fog-300);font-size:13.5px;}
+
+  /* ---------- CONTACT ---------- */
+  .contact{
+    background:linear-gradient(165deg,#111a30,#0a0e18);
+    border:1px solid var(--line);border-radius:24px;padding:60px;
+    display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;
+  }
+  .contact h2{font-size:32px;margin-bottom:16px;}
+  .contact p.lead{color:var(--fog-300);font-size:15px;max-width:420px;margin-bottom:30px;}
+  .contact-list li{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);}
+  .contact-list .ico{width:36px;height:36px;border-radius:9px;background:var(--ink-850);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--blue);font-size:15px;flex-shrink:0;}
+  .contact-list a,.contact-list span.val{font-size:14.5px;color:var(--paper-100);font-weight:500;}
+  .contact-list .lbl{display:block;font-family:var(--mono);font-size:11px;color:var(--fog-400);}
+  .social-row{display:flex;gap:12px;margin-top:28px;}
+  .social-row a{width:38px;height:38px;border-radius:9px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--fog-300);transition:.2s;}
+  .social-row a:hover{color:var(--paper-100);border-color:var(--blue);transform:translateY(-3px);}
+
+  .form-card{background:var(--ink-900);border:1px solid var(--line);border-radius:16px;padding:28px;}
+  .form-row{margin-bottom:16px;}
+  .form-row label{display:block;font-family:var(--mono);font-size:11.5px;color:var(--fog-400);margin-bottom:7px;}
+  .form-row input,.form-row textarea{
+    width:100%;background:var(--ink-850);border:1px solid var(--line);border-radius:8px;
+    padding:11px 13px;color:var(--paper-100);font-family:var(--body);font-size:14px;
+  }
+  .form-row input:focus,.form-row textarea:focus{outline:none;border-color:var(--blue);}
+  .form-row textarea{resize:vertical;min-height:90px;}
+  .submit-btn{width:100%;padding:13px;border-radius:8px;border:none;background:var(--blue);color:#fff;font-family:var(--mono);font-weight:500;font-size:13.5px;cursor:pointer;transition:.2s;}
+  .submit-btn:hover{background:var(--blue-dim);}
+
+  footer{padding:34px 0;border-top:1px solid var(--line);}
+  .footer-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--fog-400);}
+  .footer-row .brand{font-size:14px;}
+
+  /* reveal on scroll */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  @media (max-width:980px){
+    .hero-grid{grid-template-columns:1fr;}
+    .portrait-wrap{order:-1;}
+    .about-grid{grid-template-columns:1fr;gap:40px;}
+    .company-cols{grid-template-columns:1fr;}
+    .skills-grid{grid-template-columns:repeat(2,1fr);}
+    .edu-grid{grid-template-columns:1fr;}
+    .impact-stats{grid-template-columns:1fr;}
+    .workshop-grid{grid-template-columns:repeat(2,1fr);}
+    .cert-grid{grid-template-columns:repeat(2,1fr);}
+    .contact{grid-template-columns:1fr;padding:40px;}
+    nav.links{display:none;}
+    .menu-toggle{display:flex;}
+  }
+  @media (max-width:560px){
+    .hero{padding-top:130px;}
+    .hero h1{font-size:38px;}
+    .wrap{padding:0 20px;}
+    .skills-grid{grid-template-columns:1fr;}
+    .cert-grid{grid-template-columns:1fr;}
+    .workshop-grid{grid-template-columns:1fr;}
+    .company{padding:30px;}
+    .contact{padding:28px;}
+    .badge-float{display:none;}
+  }
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="wrap nav">
+    <a href="#home" class="brand">
+      <img src="/e2e-logo.jpg" alt="Errors2Experts logo" class="mark logo-mark">
+      <span>Senthil Pandi<small>Founder &amp; CEO, Errors2Experts</small></span>
+    </a>
+    <nav class="links">
+      <a href="#about">About</a>
+      <a href="#company">Company</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#impact">Impact</a>
+      <a href="#certificates">Certificates</a>
+    </nav>
+    <a href="#contact" class="cta-btn">Let's Talk →</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div id="mobileMenu" style="display:none;position:fixed;inset:76px 0 0 0;background:var(--ink-950);z-index:99;padding:30px;">
+  <nav style="display:flex;flex-direction:column;gap:22px;font-family:var(--display);font-size:20px;">
+    <a href="#about">About</a>
+    <a href="#company">Company</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#impact">Impact</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
+
+<main>
+  <!-- ---------------- HERO ---------------- -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> AVAILABLE FOR TRAINING &amp; PROJECT ENGAGEMENTS</div>
+        <h1>Senthil Pandi</h1>
+        <div class="role-line" id="roleLine"></div>
+        <p class="lead">Founder &amp; CEO of <strong style="color:var(--paper-100)">Errors2Experts</strong> — an IT Training and IT Services company. Three years spent on both sides of the screen: teaching people to write their first working program, and shipping software for clients who need it done right.</p>
+        <div class="hero-ctas">
+          <a href="https://wa.me/918056350996" class="cta-btn" target="_blank" rel="noopener">Chat on WhatsApp →</a>
+          <a href="https://errors2experts.up.railway.app/" class="cta-btn ghost" target="_blank" rel="noopener">Visit Errors2Experts ↗</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>400+</b><span>STUDENTS MENTORED</span></div>
+          <div class="stat"><b>20+</b><span>PLACED IN TOP COMPANIES</span></div>
+          <div class="stat"><b>3+</b><span>YEARS, TRAINING &amp; DELIVERY</span></div>
+        </div>
+      </div>
+
+      <div class="portrait-wrap">
+        <div class="ring"></div>
+        <div class="portrait-card">
+          <img src="/senthil-pandi.jpg" alt="Senthil Pandi, Founder and CEO of Errors2Experts">
+        </div>
+        <div class="badge-float">
+          <div class="ico">✓</div>
+          <div><b>Errors2Experts</b><span>Founder &amp; CEO</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="terminal reveal" style="max-width:640px;">
+        <div class="bar">
+          <span class="d d1"></span><span class="d d2"></span><span class="d d3"></span>
+          <span class="fname">errors2experts — training_session.py</span>
+        </div>
+        <div class="body" id="termBody">
+          <div class="line err" id="termLine1">&nbsp;</div>
+          <div class="line muted" id="termLine2">&nbsp;</div>
+          <div class="line ok" id="termLine3">&nbsp;</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- ABOUT ---------------- -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="reveal">
+          <div class="eyebrow">// ABOUT</div>
+          <h2 style="font-size:32px;margin-bottom:22px;">Built a company out of two jobs I already loved.</h2>
+          <p>I'm <strong>Senthil Pandi</strong>, Founder &amp; CEO of <strong>Errors2Experts</strong>, an IT Training and IT Services company. I've spent the last three years doing two things in parallel — training people into developers, and building software for businesses that need it.</p>
+          <p>It started as technical training: C, C++, Java, Python, and the full web stack, taught to students who walked in with zero code and walked out shipping projects. Alongside that, I worked as a software engineer and delivered client work. Errors2Experts is what happens when you stop choosing between the two and build a company around both.</p>
+          <p>Today I run the company as Founder &amp; CEO, still teach as a Technical Trainer, and lead delivery as Project Head — because the best trainers stay hands-on with real projects, and the best project leads never stop teaching their team.</p>
+        </div>
+        <div class="reveal">
+          <ul class="fact-list">
+            <li><span>NAME</span><span>Senthil Pandi</span></li>
+            <li><span>ROLE</span><span>Founder &amp; CEO, Errors2Experts</span></li>
+            <li><span>EXPERIENCE</span><span>3+ Years — IT Training &amp; IT Services</span></li>
+            <li><span>PHONE</span><span>+91 80563 50996</span></li>
+            <li><span>EMAIL</span><span>pandisenthil17@gmail.com</span></li>
+            <li><span>LOCATION</span><span>Tamil Nadu, India</span></li>
+          </ul>
+          <div class="interest-tags">
+            <span>Technical Training</span>
+            <span>Product Delivery</span>
+            <span>Mentoring</span>
+            <span>Full Stack Dev</span>
+            <span>Team Leadership</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider wrap">
+
+  <!-- ---------------- COMPANY ---------------- -->
+  <section class="section" id="company">
+    <div class="wrap">
+      <div class="company reveal">
+        <div class="company-top">
+          <div class="company-brand">
+            <img src="e2e-logo.jpg" alt="Errors2Experts logo" class="mark-lg logo-mark">
+            <div>
+              <h3>Errors2Experts</h3>
+              <p>IT TRAINING &amp; IT SERVICES</p>
+            </div>
+          </div>
+          <p class="tagline">Every error is just an expert who hasn't arrived yet. We train developers and build software — under one roof.</p>
+        </div>
+
+        <div class="company-cols">
+          <div class="offer-card">
+            <h4>IT Training <span class="tag">LEARN</span></h4>
+            <ul>
+              <li>Programming fundamentals: C, C++, Java, Python</li>
+              <li>Full-stack web development: HTML, CSS, JavaScript, ReactJS</li>
+              <li>Backend &amp; databases: Django, SQL</li>
+              <li>Developer workflow: Git &amp; GitHub</li>
+              <li>Project-based, placement-oriented mentoring</li>
+            </ul>
+          </div>
+          <div class="offer-card">
+            <h4>IT Services <span class="tag">BUILD</span></h4>
+            <ul>
+              <li>Custom web application development</li>
+              <li>Software engineering &amp; Python-based solutions</li>
+              <li>End-to-end project delivery for businesses</li>
+              <li>Technical consulting &amp; project leadership</li>
+              <li>Freelance &amp; client-partnered engagements</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="company-cta">
+          <a href="https://errors2experts.up.railway.app/" class="cta-btn" target="_blank" rel="noopener">Visit errors2experts.up.railway.app ↗</a>
+          <a href="#contact" class="cta-btn ghost">Talk to Us →</a>
+          <span class="note">Led by Senthil Pandi as Founder, CEO, Technical Trainer &amp; Project Head.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- EXPERIENCE ---------------- -->
+  <section class="section" id="experience">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">// EXPERIENCE</div>
+        <h2>Three years, four rooms, one thread</h2>
+        <p>Every role sits on the same line — training developers or delivering software — until both became one company.</p>
+      </div>
+
+      <div class="timeline reveal">
+        <div class="t-item current">
+          <div class="t-head"><h4>Founder, CEO &amp; Project Head</h4><span class="t-dur">Present</span></div>
+          <div class="t-org">Errors2Experts</div>
+          <div class="t-desc">Running the company end-to-end: setting training curriculum, leading client project delivery, and staying hands-on as a technical trainer for every batch.</div>
+          <div class="t-stack"><span>Leadership</span><span>Training</span><span>Delivery</span><span>Full Stack</span></div>
+        </div>
+        <div class="t-item">
+          <div class="t-head"><h4>Technical Trainer</h4><span class="t-dur">6 Months</span></div>
+          <div class="t-org">Login360 Technologies</div>
+          <div class="t-desc">Trained learners on core and web technologies, building the same project-first teaching approach that now shapes Errors2Experts' training programs.</div>
+          <div class="t-stack"><span>Training</span><span>Mentoring</span></div>
+        </div>
+        <div class="t-item">
+          <div class="t-head"><h4>Software Engineer</h4><span class="t-dur">6 Months</span></div>
+          <div class="t-org">Base Automation Technologies</div>
+          <div class="t-desc">Worked as a Python software engineer, building and maintaining real product code — the client-delivery half of what Errors2Experts now offers.</div>
+          <div class="t-stack"><span>Python</span><span>Software Engineering</span></div>
+        </div>
+        <div class="t-item">
+          <div class="t-head"><h4>Technical Trainer</h4><span class="t-dur">1.5 Years</span></div>
+          <div class="t-org">CSC Computer Education, Anna Nagar</div>
+          <div class="t-desc">Taught C, C++, Java, Python, HTML, CSS, JavaScript, ReactJS, Django, SQL, and Git &amp; GitHub to students across skill levels — the longest and earliest stretch of the training track.</div>
+          <div class="t-stack"><span>C</span><span>C++</span><span>Java</span><span>Python</span><span>HTML/CSS/JS</span><span>ReactJS</span><span>Django</span><span>SQL</span><span>Git/GitHub</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider wrap">
+
+  <!-- ---------------- SKILLS ---------------- -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">// SKILLS</div>
+        <h2>What I teach, and what I build with</h2>
+        <p>The same stack, used both ways — as a curriculum and as a toolkit.</p>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill"><div class="skill-head"><span>Python</span><span>92%</span></div><div class="bar-track"><div class="bar-fill" data-w="92"></div></div></div>
+        <div class="skill"><div class="skill-head"><span>Django</span><span>85%</span></div><div class="bar-track"><div class="bar-fill" data-w="85"></div></div></div>
+        <div class="skill"><div class="skill-head"><span>JavaScript</span><span>85%</span></div><div class="bar-track"><div class="bar-fill" data-w="85"></div></div></div>
+        <div class="skill"><div class="skill-head"><span>ReactJS</span><span>80%</span></div><div class="bar-track"><div class="bar-fill" data-w="80"></div></div></div>
+        <div class="skill"><div class="skill-head"><span>HTML &amp; CSS</span><span>92%</span></div><div class="bar-track"><div class="bar-fill" data-w="92"></div></div></div>
+        <div class="skill"><div class="skill-head"><span>SQL</span><span>88%</span></div><div class="bar-track"><div class="bar-fill" data-w="88"></div></div></div>
+        <div class="skill"><div class="skill-head"><span>Java</span><span>78%</span></div><div class="bar-track"><div class="bar-fill" data-w="78"></div></div></div>
+        <div class="skill"><div class="skill-head"><span>C / C++</span><span>82%</span></div><div class="bar-track"><div class="bar-fill" data-w="82"></div></div></div>
+        <div class="skill"><div class="skill-head"><span>Git &amp; GitHub</span><span>90%</span></div><div class="bar-track"><div class="bar-fill" data-w="90"></div></div></div>
+        <div class="skill"><div class="skill-head"><span>Technical Training</span><span>95%</span></div><div class="bar-track"><div class="bar-fill" data-w="95"></div></div></div>
+        <div class="skill"><div class="skill-head"><span>Project Leadership</span><span>88%</span></div><div class="bar-track"><div class="bar-fill" data-w="88"></div></div></div>
+        <div class="skill"><div class="skill-head"><span>Client Delivery</span><span>85%</span></div><div class="bar-track"><div class="bar-fill" data-w="85"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider wrap">
+
+  <!-- ---------------- IMPACT / WORKSHOPS ---------------- -->
+  <section class="section" id="impact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">// IMPACT</div>
+        <h2>Mentoring that turns into outcomes</h2>
+        <p>Workshops, bootcamps, and classroom sessions run as a technical mentor — measured by the students who walked out job-ready.</p>
+      </div>
+
+      <div class="impact-stats reveal">
+        <div class="impact-stat">
+          <b>400+</b>
+          <span>Students Mentored</span>
+        </div>
+        <div class="impact-stat">
+          <b>20+</b>
+          <span>Students Placed in Top Companies</span>
+        </div>
+        <div class="impact-stat">
+          <b>3+</b>
+          <span>Years as a Technical Mentor</span>
+        </div>
+      </div>
+
+      <div class="workshop-grid reveal">
+        <div class="workshop-card">
+          <img src="workshop-3.jpg" alt="Senthil Pandi conducting a Python training session for students" loading="lazy">
+          <div class="workshop-cap">Python Session — How Python Works</div>
+        </div>
+        <div class="workshop-card">
+          <img src="workshop-4.jpg" alt="Senthil Pandi teaching a classroom of students, Kulathur" loading="lazy">
+          <div class="workshop-cap">Classroom Training, Kulathur</div>
+        </div>
+        <div class="workshop-card">
+          <img src="workshop-2.jpg" alt="Career Readiness Workshop conducted by Senthil Pandi" loading="lazy">
+          <div class="workshop-cap">Career Readiness Workshop</div>
+        </div>
+        <div class="workshop-card">
+          <img src="workshop-1.jpg" alt="Interview Readiness Bootcamp at Errors2Experts" loading="lazy">
+          <div class="workshop-cap">Interview Readiness Bootcamp — E2E</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- EDUCATION ---------------- -->
+  <section class="section" id="education">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">// EDUCATION</div>
+        <h2>Foundation</h2>
+      </div>
+      <div class="edu-grid reveal">
+        <div class="edu-card">
+          <span class="yr">2019 – 2023 · CGPA 8.5</span>
+          <h4>B.E., Computer Science &amp; Engineering</h4>
+          <p>SBM College of Engineering and Technology</p>
+        </div>
+        <div class="edu-card">
+          <span class="yr">2018 – 2019 · 58%</span>
+          <h4>Higher Secondary Certificate</h4>
+          <p>Government Higher Secondary School, Dindigul</p>
+        </div>
+        <div class="edu-card">
+          <span class="yr">2016 – 2017 · 72%</span>
+          <h4>Secondary School Leaving Certificate</h4>
+          <p>Government Higher Secondary School, Dindigul</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider wrap">
+
+  <!-- ---------------- CERTIFICATES ---------------- -->
+  <section class="section" id="certificates">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">// CERTIFICATES</div>
+        <h2>Credentials on record</h2>
+        <p>Course, training, and recognition certificates earned across the journey.</p>
+      </div>
+      <div class="cert-grid reveal">
+        <div class="cert-card"><img src="https://senthilpandi.netlify.app/assets/s1.jpeg" alt="Certificate 1" loading="lazy"></div>
+        <div class="cert-card"><img src="https://senthilpandi.netlify.app/assets/s2.jpeg" alt="Certificate 2" loading="lazy"></div>
+        <div class="cert-card"><img src="https://senthilpandi.netlify.app/assets/s3.jpeg" alt="Certificate 3" loading="lazy"></div>
+        <div class="cert-card"><img src="https://senthilpandi.netlify.app/assets/s4.jpeg" alt="Certificate 4" loading="lazy"></div>
+        <div class="cert-card"><img src="https://senthilpandi.netlify.app/assets/s5.png" alt="Certificate 5" loading="lazy"></div>
+        <div class="cert-card"><img src="https://senthilpandi.netlify.app/assets/s6.jpeg" alt="Certificate 6" loading="lazy"></div>
+        <div class="cert-card"><img src="https://senthilpandi.netlify.app/assets/s7.jpeg" alt="Certificate 7" loading="lazy"></div>
+        <div class="cert-card"><img src="https://senthilpandi.netlify.app/assets/s8.jpeg" alt="Certificate 8" loading="lazy"></div>
+        <div class="cert-card"><img src="https://senthilpandi.netlify.app/assets/s9.jpeg" alt="Certificate 9" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- CONTACT ---------------- -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact reveal">
+        <div>
+          <div class="eyebrow">// GET IN TOUCH</div>
+          <h2>Let's build something, or train someone.</h2>
+          <p class="lead">Whether it's a training batch for your team, a full software project for your business, or a role you'd want a CEO's eye on — I'd like to hear about it.</p>
+          <ul class="contact-list">
+            <li><div class="ico">☎</div><div><span class="lbl">PHONE</span><a href="tel:+918056350996">+91 80563 50996</a></div></li>
+            <li><div class="ico">✉</div><div><span class="lbl">EMAIL</span><a href="mailto:pandisenthil17@gmail.com">pandisenthil17@gmail.com</a></div></li>
+            <li><div class="ico">◎</div><div><span class="lbl">LOCATION</span><span class="val">Dindigul, Tamil Nadu, India</span></div></li>
+            <li><div class="ico">🏢</div><div><span class="lbl">COMPANY</span><a href="https://errors2experts.up.railway.app/" target="_blank" rel="noopener">errors2experts.up.railway.app</a></div></li>
+          </ul>
+          <div class="social-row">
+            <a href="https://wa.me/918056350996" aria-label="WhatsApp" target="_blank" rel="noopener">wa</a>
+            <a href="https://www.linkedin.com/in/senthil-pandi/" aria-label="LinkedIn" target="_blank" rel="noopener">in</a>
+            <a href="https://github.com/senthilsp41" aria-label="GitHub" target="_blank" rel="noopener">gh</a>
+            <a href="https://www.instagram.com/senthil__sp/" aria-label="Instagram" target="_blank" rel="noopener">ig</a>
+            <a href="https://www.facebook.com/senthil.pandi.71697/" aria-label="Facebook" target="_blank" rel="noopener">fb</a>
+          </div>
+        </div>
+        <form class="form-card" id="contactForm" action="https://formspree.io/f/mgebdrln" method="POST">
+          <div class="form-row"><label for="cf-name">NAME</label><input id="cf-name" type="text" name="name" placeholder="Your name" required></div>
+          <div class="form-row"><label for="cf-email">EMAIL</label><input id="cf-email" type="email" name="email" placeholder="you@company.com" required></div>
+          <div class="form-row"><label for="cf-message">MESSAGE</label><textarea id="cf-message" name="message" placeholder="Tell me about the training or project..." required></textarea></div>
+          <button class="submit-btn" type="submit">Send Message →</button>
+          <p id="formStatus" style="font-family:var(--mono);font-size:12px;color:var(--fog-400);margin-top:12px;"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <span class="brand">Senthil Pandi × Errors2Experts</span>
+    <span>© 2026 Senthil Pandi. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+  // header scroll state
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 12);
+  });
+
+  // mobile menu
+  const menuToggle = document.getElementById('menuToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuToggle.addEventListener('click', () => {
+    mobileMenu.style.display = mobileMenu.style.display === 'none' ? 'block' : 'none';
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.style.display = 'none'));
+
+  // role line typing rotation
+  const roles = [
+    "Founder & CEO — Errors2Experts",
+    "Technical Trainer & Project Head",
+    "Full Stack Developer (Python / Django / React)"
+  ];
+  const roleEl = document.getElementById('roleLine');
+  let ri = 0, ci = 0, deleting = false;
+  function typeRole(){
+    const current = roles[ri];
+    ci += deleting ? -1 : 1;
+    roleEl.innerHTML = current.slice(0, ci) + '<span class="cursor"></span>';
+    let delay = deleting ? 28 : 42;
+    if(!deleting && ci === current.length){ delay = 1400; deleting = true; }
+    else if(deleting && ci === 0){ deleting = false; ri = (ri+1) % roles.length; delay = 300; }
+    setTimeout(typeRole, delay);
+  }
+  typeRole();
+
+  // terminal error->expert cycle
+  const snippets = [
+    { broken: "print(Hello, World)", err: "SyntaxError: name 'Hello' is not defined", fixed: 'print("Hello, World!")  # ✓ fixed' },
+    { broken: "consol.log('hi');", err: "ReferenceError: consol is not defined", fixed: "console.log('hi');  // ✓ fixed" },
+    { broken: "SELECT * FORM users;", err: "SyntaxError: unexpected token 'FORM'", fixed: "SELECT * FROM users;  -- ✓ fixed" },
+    { broken: "def train(): pass  # no docstring", err: "Reviewer: needs a docstring", fixed: 'def train(): """Turns errors into experts."""  # ✓ fixed' }
+  ];
+  const l1 = document.getElementById('termLine1');
+  const l2 = document.getElementById('termLine2');
+  const l3 = document.getElementById('termLine3');
+  let si = 0;
+  function runTerminal(){
+    const s = snippets[si];
+    l1.textContent = '>>> ' + s.broken;
+    l2.textContent = '';
+    l3.textContent = '';
+    setTimeout(() => { l2.textContent = s.err; }, 500);
+    setTimeout(() => { l3.textContent = s.fixed; }, 1600);
+    si = (si + 1) % snippets.length;
+  }
+  runTerminal();
+  setInterval(runTerminal, 4200);
+
+  // contact form -> Formspree (async submit, no page leave)
+  const contactForm = document.getElementById('contactForm');
+  const formStatus = document.getElementById('formStatus');
+  if(contactForm){
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const submitBtn = contactForm.querySelector('.submit-btn');
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending…';
+      formStatus.textContent = '';
+      try{
+        const res = await fetch(contactForm.action, {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { 'Accept': 'application/json' }
+        });
+        if(res.ok){
+          formStatus.textContent = "Message sent — I'll get back to you soon.";
+          formStatus.style.color = 'var(--green)';
+          contactForm.reset();
+        } else {
+          formStatus.textContent = "Something went wrong. Try WhatsApp or email instead.";
+          formStatus.style.color = 'var(--red)';
+        }
+      } catch(err){
+        formStatus.textContent = "Network error. Try WhatsApp or email instead.";
+        formStatus.style.color = 'var(--red)';
+      }
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Send Message →';
+    });
+  }
+
+  // scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+
+  // skill bars fill on view
+  const bars = document.querySelectorAll('.bar-fill');
+  const barIO = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if(e.isIntersecting){
+        e.target.style.width = e.target.dataset.w + '%';
+        barIO.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  bars.forEach(b => barIO.observe(b));
+</script>
+</body>
+</html>
